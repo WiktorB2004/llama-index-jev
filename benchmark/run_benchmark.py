@@ -17,7 +17,7 @@ import json
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -566,13 +566,13 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         "model": args.model,
         "retriever": args.retriever,
         "embed_model": args.embed_model if args.retriever == "dense" else None,
-        "created_at": datetime.now(timezone.utc).isoformat(),
+        "created_at": datetime.now(UTC).isoformat(),
         "systems": rows,
         "comparisons": comparisons,
         "rankings": rankings_out,
     }
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
     extra = f"_{_first_stage_label(args)}" if args.retriever == "dense" else ""
     out_path = args.output_dir / f"{args.preset}_{args.dataset}{extra}_{stamp}.json"
     out_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")

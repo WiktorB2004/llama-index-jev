@@ -1,6 +1,6 @@
 # Install
 
-Python **3.10+**. Two independently installable packages — pick the LlamaIndex hook you need.
+Python **3.11+**. Two independently installable packages — pick the LlamaIndex hook you need.
 
 === "Rerank"
 
