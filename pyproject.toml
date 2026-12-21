@@ -3,7 +3,7 @@ name = "llama-index-jev"
 version = "0.1.1"
 description = "Workspace root for LlamaIndex Jev integrations"
 readme = "README.md"
-requires-python = ">=3.10,<4.0"
+requires-python = ">=3.11,<4.0"
 dependencies = [
     "llama-index-postprocessor-jev",
     "llama-index-selectors-jev",
@@ -46,7 +46,7 @@ llama-index-selectors-jev = { workspace = true }
 pythonpath = ["."]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 files = [
     "packages/llama-index-postprocessor-jev/llama_index",
     "packages/llama-index-selectors-jev/llama_index",

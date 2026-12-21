@@ -4,7 +4,7 @@ version = "0.1.1"
 description = "Drop-in LlamaIndex reranker powered by TypeSafe Jev (typed 0–3 scores)"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.10,<4.0"
+requires-python = ">=3.11,<4.0"
 authors = [{ name = "WiktorB2004" }]
 keywords = [
     "llamaindex",
@@ -25,7 +25,6 @@ classifiers = [
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",

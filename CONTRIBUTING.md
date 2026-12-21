@@ -26,7 +26,7 @@ Do **not** open a public issue for a vulnerability or a leaked API key. See [SEC
 
 ## Setup
 
-Python 3.10+ and [uv](https://docs.astral.sh/uv/).
+Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync

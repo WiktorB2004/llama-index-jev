@@ -4,7 +4,7 @@ Drop-in LlamaIndex **reranker** and **router** powered by [TypeSafe Jev](https:/
 
 [![PyPI - postprocessor](https://img.shields.io/pypi/v/llama-index-postprocessor-jev?label=postprocessor)](https://pypi.org/project/llama-index-postprocessor-jev/)
 [![PyPI - selectors](https://img.shields.io/pypi/v/llama-index-selectors-jev?label=selectors)](https://pypi.org/project/llama-index-selectors-jev/)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://pypi.org/project/llama-index-postprocessor-jev/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://pypi.org/project/llama-index-postprocessor-jev/)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://wiktorb2004.github.io/llama-index-jev/)
 [![CI](https://img.shields.io/github/actions/workflow/status/WiktorB2004/llama-index-jev/ci.yml?branch=main&label=CI)](https://github.com/WiktorB2004/llama-index-jev/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/WiktorB2004/llama-index-jev)](LICENSE)
