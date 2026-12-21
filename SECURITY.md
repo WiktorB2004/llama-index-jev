@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-The `0.1.x` line on `main` is supported. Older tags are not.
+The `0.2.x` line on `main` is supported. Older tags are not.
 
 ## Reporting a vulnerability
 

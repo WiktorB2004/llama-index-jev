@@ -10,8 +10,8 @@ authors:
 repository-code: https://github.com/WiktorB2004/llama-index-jev
 url: https://wiktorb2004.github.io/llama-index-jev/
 license: MIT
-version: "0.1.1"
-date-released: "2026-09-18"
+version: "0.2.0"
+date-released: "2026-12-21"
 keywords:
   - llamaindex
   - rerank

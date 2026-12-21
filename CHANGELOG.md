@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - **Breaking:** drop Python 3.10, which reached end of life in October 2026. Both packages now require Python 3.11+; on 3.10, pip keeps installing 0.1.1
 - GitHub community files: contributing guide, code of conduct, security policy, issue and PR templates
